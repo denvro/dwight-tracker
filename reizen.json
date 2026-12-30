@@ -22,5 +22,36 @@
       "Weer": "Wisselvallig, met regen in de middag",
       "Opmerkingen": "Prachtige uitzichten. De Stelviopas is een aanrader."
     }
+  },
+  {
+    "titel": "Slovenië",
+    "datum": "september 2024",
+    "gpxBestand": "gpx/slovenie_2024.gpx",
+    "aanrijroutes": [
+      "gpx/slovenie_2024_naar_huis.gpx"
+    ],
+    "info": {
+      "Opmerkingen": ""
+    }
+  },
+  {
+    "titel": "Sabbatical",
+    "datum": "mei t/m augustus 2025",
+    "gpxBestand": "gpx/sabbatical_2025.gpx",
+    "aanrijroutes": [
+      "gpx/sabbatical_2025_verplaatsingen.gpx",
+      "gpx/sabbatical_2025_overtocht.gpx",
+      "gpx/sabbatical_2025_niet_opgenomen.gpx"
+    ],
+    "landen": [
+      { "naam": "Italië", "dagen": [1, 10] },
+      { "naam": "Griekenland", "dagen": [11, 16] },
+      { "naam": "Albanië", "dagen": [17, 26] },
+      { "naam": "Montenegro", "dagen": [27, 34] },
+      { "naam": "Bosnië en Herzegovina", "dagen": [35, 48] }
+    ],
+    "info": {
+      "Opmerkingen": ""
+    }
   }
 ]
