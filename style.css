@@ -1,99 +1,278 @@
 /* style.css */
 
+:root {
+    --inkt: #17302a;
+    --inkt-zacht: #566a63;
+    --lijn: #d3dcd7;
+    --papier: #ffffff;
+    --gekozen: #f1f5f2;
+    --route: #c4004f; /* zelfde kleur als KLEUR.route in kaart.js */
+}
+
 /* =================================== */
-/* 1. Basis Layout & Kaart             */
+/* 1. Indeling                         */
 /* =================================== */
 
-html, body {
-    height: 100%;
-    width: 100%;
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    font-family: "Overpass Variable", "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+    color: var(--inkt);
+    background: var(--papier);
+}
+
+.paneel {
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    border-right: 1px solid var(--lijn);
+}
+
+.kaart {
+    position: relative;
+    height: 100vh;
+    height: 100dvh;
+    background: #fafaf6;
+}
+
+#map { position: absolute; inset: 0; }
+
+/* =================================== */
+/* 2. Kop                              */
+/* =================================== */
+
+.kop { padding: 28px 24px 20px; }
+
+.kop h1 {
     margin: 0;
-    padding: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 44px;
+    font-weight: 850;
+    line-height: 1;
+    letter-spacing: -0.025em;
 }
 
-#map {
-    height: 100%;
-    width: 100%;
-}
+.kop p { margin: 8px 0 0; color: var(--inkt-zacht); }
 
-/* =================================== */
-/* 2. Algemene Popup Styling           */
-/* =================================== */
-
-/* De buitenste container van de popup */
-.leaflet-popup-content-wrapper {
-    background: #f8f9fa;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-/* De daadwerkelijke content binnen de popup */
-.leaflet-popup-content {
-    margin: 15px 20px;
-    line-height: 1.5;
-    width: 320px !important; /* Vaste breedte op desktop */
-}
-
-/* =================================== */
-/* 3. Popup Content Styling            */
-/* =================================== */
-
-.popup-header h3 {
-    margin: 0 0 5px 0;
-    color: #333;
-}
-
-.popup-header p {
-    margin: 0 0 15px 0;
-    font-size: 0.9em;
-    color: #666;
-}
-
-.info-lijst {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    font-size: 0.9em;
-}
-
-.info-lijst li {
-    padding: 6px 0; /* Iets meer ruimte */
-    border-bottom: 1px solid #e9ecef; /* Subtiele scheidingslijn */
-}
-
-.info-lijst li:last-child {
-    border-bottom: none;
-}
-
-.info-lijst strong {
-    color: #343a40; /* Iets donkerder voor beter contrast */
-}
-
-/* =================================== */
-/* 4. GPX Marker & Iconen              */
-/* =================================== */
-
-.gpx-marker {
+.kop button {
+    margin-top: 12px;
+    padding: 7px 14px 5px; /* Overpass staat iets hoog in de regel */
+    font: inherit;
+    font-weight: 600;
+    color: var(--inkt);
     background: none;
-    border: none;
+    border: 1px solid var(--inkt);
+    border-radius: 4px;
+    cursor: pointer;
 }
 
-.material-symbols-outlined {
-    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
-    font-size: 48px;
+.kop button:hover { background: var(--inkt); color: var(--papier); }
+
+/* =================================== */
+/* 3. Lijst met reizen                 */
+/* =================================== */
+
+.jaar {
+    margin: 0;
+    padding: 14px 24px 6px;
+    font-size: 16px;
+    font-weight: 700;
+    border-top: 1px solid var(--lijn);
+}
+
+.lijst { list-style: none; margin: 0; padding: 0; }
+
+.reis { padding: 10px 24px 16px; cursor: pointer; }
+.reis:hover, .reis.gekozen { background: var(--gekozen); }
+.reis.gekozen { cursor: default; box-shadow: inset 4px 0 0 var(--route); }
+
+.reis-knop {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 12px;
+    align-items: baseline;
+    width: 100%;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.reis-titel { font-size: 20px; font-weight: 700; line-height: 1.25; }
+.reis-km { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.reis-datum { color: var(--inkt-zacht); }
+
+.reis-fout { margin: 8px 0 0; color: #a02020; }
+
+:focus-visible { outline: 3px solid #1c6dd0; outline-offset: 2px; }
+
+/* =================================== */
+/* 4. Hoogteprofiel                    */
+/* =================================== */
+
+.profiel { position: relative; margin-top: 8px; }
+
+.profiel svg {
+    display: block;
+    width: 100%;
+    height: 48px;
+    overflow: visible;
+    transition: height 0.25s ease-out;
+}
+
+.gekozen .profiel svg { height: 128px; }
+
+.profiel .vlak { stroke: none; }
+.profiel .rand {
+    fill: none;
+    stroke: var(--inkt);
+    stroke-width: 1.25;
+    vector-effect: non-scaling-stroke;
+}
+
+/* Daggrenzen, wijzer en bijschriften horen alleen bij de gekozen reis */
+.dag-streep, .wijzer, .aflezing { display: none; }
+
+.gekozen .dag-streep {
+    display: block;
+    position: absolute;
+    top: 0;
+    height: 128px;
+    border-left: 1px dashed var(--inkt-zacht);
+}
+
+.dag-streep span {
+    position: absolute;
+    top: -4px;
+    left: 4px;
+    font-size: 13px;
+    color: var(--inkt-zacht);
+}
+
+.gekozen .profiel { touch-action: pan-y; cursor: crosshair; }
+
+.wijzer.actief {
+    display: block;
+    position: absolute;
+    top: 0;
+    height: 128px;
+    border-left: 2px solid var(--route);
+}
+
+.gekozen .aflezing {
+    display: block;
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: var(--inkt-zacht);
+    font-variant-numeric: tabular-nums;
 }
 
 /* =================================== */
-/* 5. Responsive Styling voor Mobiel   */
+/* 5. Details van de gekozen reis      */
+/* =================================== */
+
+.details { display: none; }
+.gekozen .details { display: block; }
+
+.details p { margin: 14px 0 0; }
+
+.details dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 16px;
+    margin: 14px 0 0;
+}
+
+.details dt { color: var(--inkt-zacht); }
+.details dd { margin: 0; font-weight: 600; }
+
+.landen-kop { margin: 16px 0 4px; font-size: 16px; font-weight: 700; }
+
+.land-knop {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px 10px 6px;
+    font: inherit;
+    color: var(--inkt);
+    text-align: left;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--lijn);
+    cursor: pointer;
+}
+
+.land-knop span:last-child { font-variant-numeric: tabular-nums; }
+.land-knop:hover { background: #e2eae5; }
+.land-knop[aria-pressed="true"] { font-weight: 700; color: var(--papier); background: var(--inkt); border-color: var(--inkt); }
+
+/* =================================== */
+/* 6. Kaart                            */
+/* =================================== */
+
+.maplibregl-map { font: inherit; }
+
+.maplibregl-ctrl-group, #satelliet {
+    background: #fff;
+    border: 1px solid var(--inkt-zacht);
+    border-radius: 4px;
+    box-shadow: none !important;
+}
+
+.maplibregl-ctrl-attrib { font-size: 11px; }
+
+#satelliet {
+    position: absolute;
+    z-index: 3;
+    top: 10px;
+    right: 10px;
+    padding: 7px 14px 5px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--inkt);
+    cursor: pointer;
+}
+
+#satelliet[aria-pressed="true"] { background: var(--inkt); color: #fff; }
+
+.plek-marker {
+    z-index: 2;
+    width: 18px;
+    height: 18px;
+    background: var(--inkt);
+    border: 3px solid #fff;
+    border-radius: 50%;
+}
+
+/* =================================== */
+/* 7. Telefoon: kaart boven, lijst onder */
 /* =================================== */
 
 @media (max-width: 768px) {
-    .leaflet-popup-content {
-        width: 85vw !important; /* Maak de popup breder op mobiele schermen */
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: 48vh 52vh;
+        grid-template-rows: 48dvh 52dvh;
     }
 
-    .popup-header h3 {
-        font-size: 1.2em; /* Grotere titel op mobiel */
-    }
+    .kaart { grid-row: 1; height: auto; }
+    .paneel { grid-row: 2; height: auto; border-right: 0; border-top: 1px solid var(--inkt-zacht); }
+
+    .kop { padding: 16px 18px 14px; }
+    .kop h1 { font-size: 32px; }
+    .kop p { margin-top: 4px; }
+    .jaar { padding: 12px 18px 4px; }
+    .reis { padding: 10px 18px 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .profiel svg { transition: none; }
 }

@@ -1,0 +1,435 @@
+{
+  "gpx/route_2_italiaanse_alpen.gpx": {
+    "bijgewerkt": "2026-12-29",
+    "passen": [
+      {
+        "naam": "Colletto Pramand",
+        "hoogte": null,
+        "lat": 45.06791,
+        "lon": 6.83884
+      },
+      {
+        "naam": "Col Basset",
+        "hoogte": 2596,
+        "lat": 45.08121,
+        "lon": 6.80256
+      },
+      {
+        "naam": "Colle della Forca",
+        "hoogte": 1346,
+        "lat": 45.07299,
+        "lon": 6.7108
+      },
+      {
+        "naam": "Col de Sommeiller / Colle del Sommeiller",
+        "hoogte": 3009,
+        "lat": 45.13321,
+        "lon": 6.84585
+      },
+      {
+        "naam": "Colletto di Costa Treceira",
+        "hoogte": 2463,
+        "lat": 44.98578,
+        "lon": 6.87024
+      },
+      {
+        "naam": "Colle del Sestriere",
+        "hoogte": 2035,
+        "lat": 44.95909,
+        "lon": 6.88254
+      },
+      {
+        "naam": "Colletto della Coche",
+        "hoogte": null,
+        "lat": 44.93783,
+        "lon": 6.77148
+      }
+    ]
+  },
+  "gpx/route_1_alex_tincave.gpx": {
+    "bijgewerkt": "2026-12-29",
+    "passen": [
+      {
+        "naam": "Col de Bluffy",
+        "hoogte": 631,
+        "lat": 45.87318,
+        "lon": 6.21202
+      },
+      {
+        "naam": "Col de la Croix Fry",
+        "hoogte": 1467,
+        "lat": 45.87758,
+        "lon": 6.40602
+      },
+      {
+        "naam": "Col de Merdassier",
+        "hoogte": 1500,
+        "lat": 45.86277,
+        "lon": 6.41686
+      },
+      {
+        "naam": "Col des Aravis",
+        "hoogte": 1487,
+        "lat": 45.87228,
+        "lon": 6.46487
+      },
+      {
+        "naam": "Col de L'Arpettaz",
+        "hoogte": 1581,
+        "lat": 45.79688,
+        "lon": 6.43362
+      },
+      {
+        "naam": "Col du Méraillet",
+        "hoogte": 1605,
+        "lat": 45.69491,
+        "lon": 6.63364
+      },
+      {
+        "naam": "Col du Pré",
+        "hoogte": 1703,
+        "lat": 45.6903,
+        "lon": 6.59797
+      },
+      {
+        "naam": "Le Cormet D'Arêche",
+        "hoogte": 2111,
+        "lat": 45.61731,
+        "lon": 6.60311
+      }
+    ]
+  },
+  "gpx/slovenie_2024.gpx": {
+    "bijgewerkt": "2026-12-29",
+    "passen": [
+      {
+        "naam": "Kneška vrata",
+        "hoogte": 691,
+        "lat": 45.72408,
+        "lon": 14.48835
+      },
+      {
+        "naam": "Volovljek",
+        "hoogte": 1020,
+        "lat": 46.28319,
+        "lon": 14.68838
+      },
+      {
+        "naam": "Paulitschsattel / Pavličevo sedlo",
+        "hoogte": 1338,
+        "lat": 46.42521,
+        "lon": 14.58519
+      },
+      {
+        "naam": "Seebergsattel / Jezerski vrh",
+        "hoogte": 1215,
+        "lat": 46.41913,
+        "lon": 14.52703
+      }
+    ]
+  },
+  "gpx/italie_2025.gpx": {
+    "bijgewerkt": "2026-12-29",
+    "passen": [
+      {
+        "naam": "Passo di Costalunga - Karerpass",
+        "hoogte": 1745,
+        "lat": 46.40428,
+        "lon": 11.60899
+      },
+      {
+        "naam": "Passo Campolongo",
+        "hoogte": 1875,
+        "lat": 46.51386,
+        "lon": 11.87237
+      },
+      {
+        "naam": "Gardenapas",
+        "hoogte": 2121,
+        "lat": 46.54982,
+        "lon": 11.80839
+      },
+      {
+        "naam": "Sela de Culac",
+        "hoogte": 2018,
+        "lat": 46.53847,
+        "lon": 11.7834
+      },
+      {
+        "naam": "Sellapas",
+        "hoogte": 2240,
+        "lat": 46.50807,
+        "lon": 11.76733
+      },
+      {
+        "naam": "Jouf de Pordoi - Passo Pordoi - Pordoijoch",
+        "hoogte": 2239,
+        "lat": 46.48755,
+        "lon": 11.81219
+      },
+      {
+        "naam": "Passo di Giau",
+        "hoogte": 2236,
+        "lat": 46.48252,
+        "lon": 12.05367
+      },
+      {
+        "naam": "Forcella di Zonia",
+        "hoogte": 2229,
+        "lat": 46.47975,
+        "lon": 12.05965
+      },
+      {
+        "naam": "Passo Ciola",
+        "hoogte": 580,
+        "lat": 43.97965,
+        "lon": 12.1397
+      },
+      {
+        "naam": "Passo Monte Finocchio",
+        "hoogte": 607,
+        "lat": 43.94689,
+        "lon": 12.13344
+      },
+      {
+        "naam": "Passo Seragio",
+        "hoogte": 1120,
+        "lat": 42.9171,
+        "lon": 11.65723
+      },
+      {
+        "naam": "Valico Fuscello",
+        "hoogte": 1050,
+        "lat": 42.56446,
+        "lon": 12.91436
+      },
+      {
+        "naam": "Sella di Fonte Tettone",
+        "hoogte": 1650,
+        "lat": 42.17048,
+        "lon": 14.11505
+      },
+      {
+        "naam": "Cima Mammarosa",
+        "hoogte": 1650,
+        "lat": 42.17112,
+        "lon": 14.11655
+      },
+      {
+        "naam": "Passo Lanciano",
+        "hoogte": 1318,
+        "lat": 42.18895,
+        "lon": 14.1045
+      }
+    ]
+  },
+  "gpx/sabbatical_2025.gpx": {
+    "bijgewerkt": "2026-12-29",
+    "passen": [
+      {
+        "naam": "Passo di Costalunga - Karerpass",
+        "hoogte": 1745,
+        "lat": 46.40428,
+        "lon": 11.60899
+      },
+      {
+        "naam": "Jouf de Pordoi - Passo Pordoi - Pordoijoch",
+        "hoogte": 2239,
+        "lat": 46.48755,
+        "lon": 11.81219
+      },
+      {
+        "naam": "Passo Campolongo",
+        "hoogte": 1875,
+        "lat": 46.51386,
+        "lon": 11.87237
+      },
+      {
+        "naam": "Gardenapas",
+        "hoogte": 2121,
+        "lat": 46.54982,
+        "lon": 11.80839
+      },
+      {
+        "naam": "Sela de Culac",
+        "hoogte": 2018,
+        "lat": 46.53847,
+        "lon": 11.7834
+      },
+      {
+        "naam": "Sellapas",
+        "hoogte": 2240,
+        "lat": 46.50807,
+        "lon": 11.76733
+      },
+      {
+        "naam": "Passo di Giau",
+        "hoogte": 2236,
+        "lat": 46.48252,
+        "lon": 12.05367
+      },
+      {
+        "naam": "Forcella di Zonia",
+        "hoogte": 2229,
+        "lat": 46.47975,
+        "lon": 12.05965
+      },
+      {
+        "naam": "Passo Ciola",
+        "hoogte": 580,
+        "lat": 43.97965,
+        "lon": 12.1397
+      },
+      {
+        "naam": "Passo Monte Finocchio",
+        "hoogte": 607,
+        "lat": 43.94689,
+        "lon": 12.13344
+      },
+      {
+        "naam": "Passo Seragio",
+        "hoogte": 1120,
+        "lat": 42.9171,
+        "lon": 11.65723
+      },
+      {
+        "naam": "Valico Fuscello",
+        "hoogte": 1050,
+        "lat": 42.56446,
+        "lon": 12.91436
+      },
+      {
+        "naam": "Sella di Fonte Tettone",
+        "hoogte": 1650,
+        "lat": 42.17048,
+        "lon": 14.11505
+      },
+      {
+        "naam": "Cima Mammarosa",
+        "hoogte": 1650,
+        "lat": 42.17112,
+        "lon": 14.11655
+      },
+      {
+        "naam": "Passo Lanciano",
+        "hoogte": 1318,
+        "lat": 42.18895,
+        "lon": 14.1045
+      },
+      {
+        "naam": "Qafa Shkallës",
+        "hoogte": 570,
+        "lat": 40.14969,
+        "lon": 19.79727
+      },
+      {
+        "naam": "Qafa Kishës",
+        "hoogte": 726,
+        "lat": 40.13231,
+        "lon": 19.79154
+      },
+      {
+        "naam": "Qafa Gjarpërit",
+        "hoogte": 1525,
+        "lat": 40.66292,
+        "lon": 20.34084
+      },
+      {
+        "naam": "Qafa e Plloçës",
+        "hoogte": 953,
+        "lat": 40.86032,
+        "lon": 20.69438
+      },
+      {
+        "naam": "Qafë Thanë",
+        "hoogte": 936,
+        "lat": 41.06506,
+        "lon": 20.6088
+      },
+      {
+        "naam": "Qafa e Murizës",
+        "hoogte": 1231,
+        "lat": 41.42721,
+        "lon": 20.01131
+      },
+      {
+        "naam": "Qafa Kasharit",
+        "hoogte": null,
+        "lat": 41.3671,
+        "lon": 19.70388
+      },
+      {
+        "naam": "Doberdol Pass",
+        "hoogte": 2203,
+        "lat": 42.53023,
+        "lon": 20.08846
+      },
+      {
+        "naam": "Ćafa Bjelaj",
+        "hoogte": null,
+        "lat": 42.54862,
+        "lon": 20.04245
+      },
+      {
+        "naam": "Qafa Bellazs",
+        "hoogte": 1972,
+        "lat": 42.54777,
+        "lon": 20.03885
+      },
+      {
+        "naam": "Pločice",
+        "hoogte": null,
+        "lat": 42.53442,
+        "lon": 20.01468
+      },
+      {
+        "naam": "Qafa Varri Çeke Hasanit",
+        "hoogte": null,
+        "lat": 42.53017,
+        "lon": 20.01827
+      },
+      {
+        "naam": "Aljuci Pass",
+        "hoogte": 1916,
+        "lat": 42.51528,
+        "lon": 20.00867
+      },
+      {
+        "naam": "Vranica Pass",
+        "hoogte": 1630,
+        "lat": 42.51218,
+        "lon": 19.98352
+      },
+      {
+        "naam": "Trešnjevik",
+        "hoogte": 1573,
+        "lat": 42.73552,
+        "lon": 19.68442
+      },
+      {
+        "naam": "Пријеспа",
+        "hoogte": 1884,
+        "lat": 43.1198,
+        "lon": 18.98671
+      },
+      {
+        "naam": "Grebak",
+        "hoogte": 1093,
+        "lat": 43.24872,
+        "lon": 18.09434
+      },
+      {
+        "naam": "Pavlovica",
+        "hoogte": 1026,
+        "lat": 44.05325,
+        "lon": 17.65239
+      },
+      {
+        "naam": "Vjetrenice",
+        "hoogte": null,
+        "lat": 44.17614,
+        "lon": 17.84491
+      }
+    ]
+  }
+}
